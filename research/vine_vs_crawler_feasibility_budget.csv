@@ -1,0 +1,49 @@
+path,stage,stage_timing,category,low_inr_lakh,high_inr_lakh,basis_or_assumption,source_or_note
+Vine robot,Proof of concept,Months 0-9,Engineering team (4-5 FTE incl modest founder draw),30,50,Mechanical/soft robotics controls embedded software and field engineering; early India startup salary planning assumption,Bottom-up planning estimate; no vine robot India vendor price found
+Vine robot,Proof of concept,Months 0-9,Soft body pressure system and prototype fabrication,10,20,Multiple body materials tip mounts canister and fabrication iterations,Bottom-up planning estimate
+Vine robot,Proof of concept,Months 0-9,Camera sensors controls and compute,8,15,Visual payload lighting tether pressure control and data logging; no advanced NDT,Bottom-up planning estimate
+Vine robot,Proof of concept,Months 0-9,Test rig fixtures and basic safety equipment,5,10,Representative pipe mock-ups pressure testing and recovery fixtures,Bottom-up planning estimate
+Vine robot,Proof of concept,Months 0-9,IP legal customer discovery and administration,2,5,Initial patent review and limited buyer interviews,Bottom-up planning estimate
+Vine robot,Proof of concept,Months 0-9,Contingency,8,15,Approx 15 percent allowance on prototype uncertainty,Planning allowance
+Vine robot,Proof of concept,Months 0-9,STAGE TOTAL,63,115,Incremental stage spend; excludes recoverable GST and financing costs,Calculated from line items
+Vine robot,Field pilot,Additional months 10-18,Engineering and field team,35,55,Incremental 6-9 months to ruggedize and support two field units,Bottom-up planning estimate
+Vine robot,Field pilot,Additional months 10-18,Ruggedized pilot units and materials,18,35,Two pilot systems including spare bodies and field-replaceable parts,Bottom-up planning estimate
+Vine robot,Field pilot,Additional months 10-18,Site tests tooling and instrumentation,10,20,Utility/industrial test setup and comparative measurements,Bottom-up planning estimate
+Vine robot,Field pilot,Additional months 10-18,Travel training and site safety,8,15,Multi-site deployments; partner access can reduce cost,Bottom-up planning estimate
+Vine robot,Field pilot,Additional months 10-18,Quality IP and compliance review,5,10,Product documentation and application-specific review; excludes full hazardous-area certification,Bottom-up planning estimate
+Vine robot,Field pilot,Additional months 10-18,Contingency,11,20,Approx 15 percent allowance,Planning allowance
+Vine robot,Field pilot,Additional months 10-18,STAGE TOTAL,87,155,Incremental stage spend,Calculated from line items
+Vine robot,First commercial year,Additional 12 months,8-12 FTE staff,120,210,Engineering field operations customer support and founders on modest draw,Bottom-up planning estimate
+Vine robot,First commercial year,Additional 12 months,Production and QA tooling,25,50,Small-batch assembly fixtures and incoming/finished QA,Bottom-up planning estimate
+Vine robot,First commercial year,Additional 12 months,Three sellable robot units,30,75,Small-batch body and sensing hardware; heavily uncertain until design freeze,Bottom-up planning estimate
+Vine robot,First commercial year,Additional 12 months,Service vehicle and field kit,15,30,One fitted vehicle and core deployment equipment,Bottom-up planning estimate
+Vine robot,First commercial year,Additional 12 months,Compliance insurance quality and IP,10,20,Customer/site approvals and product liability planning; scope varies by application,Bottom-up planning estimate
+Vine robot,First commercial year,Additional 12 months,Sales demos and tender activity,15,30,Travel demonstrations bid preparation and channel development,Bottom-up planning estimate
+Vine robot,First commercial year,Additional 12 months,Spares warranty reserve and working capital,30,60,Consumables repairs and customer payment-cycle buffer,Bottom-up planning estimate
+Vine robot,First commercial year,Additional 12 months,Contingency,37,71,Approx 15 percent allowance,Planning allowance
+Vine robot,First commercial year,Additional 12 months,STAGE TOTAL,282,546,Incremental stage spend,Calculated from line items
+Vine robot,Cumulative through first commercial year,Up to 30 months,CUMULATIVE TOTAL,432,816,Proof of concept plus field pilot plus first commercial year,Calculated from stage totals
+Crawler entry,Proof of concept,Months 0-6,Existing crawler system purchase,25,70,One locally available system; varies by diameter range camera laser/sonar and included service,PSA compendium gives Endobot INR 25-40L; GeM result lists END-090 at INR 70.995L within a larger package: https://psa.gov.in/CMS/web/sites/default/files/publication/Water%20Technology%20Compendium.pdf#page=35 ; https://tenderkart.in/tender/bd1b540a-09d1-4f29-8d28-f88b4f27f27d
+Crawler entry,Proof of concept,Months 0-6,Operations and engineering team (3-4 FTE),18,32,Initial service operation and reporting,Bottom-up planning estimate
+Crawler entry,Proof of concept,Months 0-6,Vehicle and equipment modification,8,15,Transport installation power and deployment fixtures,Bottom-up planning estimate
+Crawler entry,Proof of concept,Months 0-6,Software data and safety setup,5,10,Reporting workflows data storage PPE and site setup,Bottom-up planning estimate
+Crawler entry,Proof of concept,Months 0-6,Customer demonstrations and field travel,3,7,Initial demonstrations and sample inspection work,Bottom-up planning estimate
+Crawler entry,Proof of concept,Months 0-6,Contingency,9,20,Approx 15 percent allowance,Planning allowance
+Crawler entry,Proof of concept,Months 0-6,STAGE TOTAL,68,154,Incremental stage spend; equipment configuration drives range,Calculated from line items
+Crawler entry,Field pilot,Additional months 7-12,Additional modules/system capability,25,50,Second diameter band or add-on module to serve paid pilot scope,Bottom-up planning estimate; validate with current vendor quotations
+Crawler entry,Field pilot,Additional months 7-12,Field crew and operations,15,25,Incremental 6 months for inspection delivery,Bottom-up planning estimate
+Crawler entry,Field pilot,Additional months 7-12,Additional vehicle or deployment fit-out,10,20,May be avoided by renting/partnering,Bottom-up planning estimate
+Crawler entry,Field pilot,Additional months 7-12,Software/reporting and data integration,5,12,Client-ready reports dashboard and GIS/data exchange,Bottom-up planning estimate
+Crawler entry,Field pilot,Additional months 7-12,Spares maintenance and site pilots,8,15,Wear parts repairs cleaning and pilot work,Bottom-up planning estimate
+Crawler entry,Field pilot,Additional months 7-12,Contingency,10,18,Approx 15 percent allowance,Planning allowance
+Crawler entry,Field pilot,Additional months 7-12,STAGE TOTAL,73,140,Incremental stage spend,Calculated from line items
+Crawler entry,First commercial year,Additional 12 months,6-8 FTE staff,60,100,Operators maintenance sales and reporting; modest founder draw included,Bottom-up planning estimate
+Crawler entry,First commercial year,Additional 12 months,One to two additional inspection systems,50,140,Capacity expansion; local government compendium and procurement price references vary widely,PSA compendium gives Endobot INR 25-40L; one GeM line item INR 70.995L in package
+Crawler entry,First commercial year,Additional 12 months,Vehicle fleet and deployment kit,15,30,One or two fitted vehicles depending on concurrent service area,Bottom-up planning estimate
+Crawler entry,First commercial year,Additional 12 months,Spares repair and service support,10,20,Warranty obligations breakdown reserve and preventive maintenance,Bottom-up planning estimate
+Crawler entry,First commercial year,Additional 12 months,Software and data systems,5,15,Licenses hosting and customer reporting,Bottom-up planning estimate
+Crawler entry,First commercial year,Additional 12 months,Sales tenders and customer demos,15,25,"Travel, bid costs and pilot demonstrations",Bottom-up planning estimate
+Crawler entry,First commercial year,Additional 12 months,Working capital,25,45,Public-sector payment cycles and mobilization float,Bottom-up planning estimate
+Crawler entry,First commercial year,Additional 12 months,Contingency,27,56,Approx 15 percent allowance,Planning allowance
+Crawler entry,First commercial year,Additional 12 months,STAGE TOTAL,207,431,Incremental stage spend,Calculated from line items
+Crawler entry,Cumulative through first commercial year,Up to 24 months,CUMULATIVE TOTAL,348,725,Proof of concept plus field pilot plus first commercial year,Calculated from stage totals
